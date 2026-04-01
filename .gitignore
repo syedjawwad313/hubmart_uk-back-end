@@ -1,0 +1,17 @@
+# Python dependencies
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+*.sqlite3
+
+# Environment variables
+.env
+
+# Others
+staticfiles/
+media/
+.DS_Store

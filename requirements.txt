@@ -1,0 +1,16 @@
+django
+djangorestframework
+django-cors-headers
+django-filter
+psycopg2-binary
+channels
+channels-redis
+daphne
+stripe
+djangorestframework-simplejwt
+drf-spectacular
+whitenoise
+gunicorn
+django-environ
+Pillow
+
